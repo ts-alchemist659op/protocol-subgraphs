@@ -168,7 +168,6 @@ export function handleAssetSourceUpdated(event: AssetSourceUpdated): void {
 
   let priceOracleAsset = getPriceOracleAsset(assetAddress.toHexString());
   priceOracleAsset.fromChainlinkSourcesRegistry = false;
-  log.error('1 ------------------------', []);
   priceFeedUpdated(event, assetAddress, assetOracleAddress, priceOracleAsset, priceOracle);
 }
 
@@ -179,6 +178,5 @@ export function handleChainlinkAggregatorUpdated(event: AggregatorUpdated): void
   let priceOracle = getOrInitPriceOracle();
   let priceOracleAsset = getPriceOracleAsset(assetAddress.toHexString());
   priceOracleAsset.fromChainlinkSourcesRegistry = true;
-  log.error('2 ------------------------', []);
   priceFeedUpdated(event, assetAddress, assetOracleAddress, priceOracleAsset, priceOracle);
 }
