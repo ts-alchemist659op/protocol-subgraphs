@@ -10,13 +10,13 @@ import {
   PriceOracleUpdated,
   ProxyCreated,
   EmergencyAdminUpdated,
-} from '../../generated/templates/LendingPoolAddressesProvider/LendingPoolAddressesProvider';
+} from '../../../generated/templates/LendingPoolAddressesProvider/LendingPoolAddressesProvider';
 import {
   LendingPool as LendingPoolContract,
   LendingPoolConfigurator as LendingPoolConfiguratorContract,
-} from '../../generated/templates';
+} from '../../../generated/templates';
 import { createMapContractToPool, getOrInitPriceOracle } from '../../helpers/initializers';
-import { Pool, PoolConfigurationHistoryItem } from '../../generated/schema';
+import { Pool, PoolConfigurationHistoryItem } from '../../../generated/schema';
 import { EventTypeRef, getHistoryId } from '../../utils/id-generation';
 
 let POOL_COMPONENTS = [
